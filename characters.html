@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Characters</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f8ff;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #0066aa;
+      margin-bottom: 30px;
+    }
+
+    /* Grid Container */
+    .characters-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    /* Card */
+    .character-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 220px;
+      padding: 20px;
+      transition: transform 0.2s ease;
+    }
+
+    .character-card:hover {
+      transform: scale(1.05);
+    }
+
+    .character-card img {
+      width: 120px;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .character-card h3 {
+      margin: 10px 0 5px;
+      color: #333;
+    }
+
+    .character-card p {
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Meet the Characters</h1>
+
+  <!-- Tambahin tombol back disini -->
+  <div style="margin-bottom: 20px;">
+    <a href="home.html" 
+       style="background:#0066aa; color:white; padding:10px 20px; 
+              border-radius:8px; text-decoration:none; font-weight:bold;">
+      ← Back to Home
+    </a>
+  </div>
+
+  <!-- Baru lanjut ke grid karakter -->
+  <div class="characters-grid">
+    <!-- card karakter disini -->
+  </div>
+
+</body>
+
+
+  <div class="characters-grid">
+    <div class="character-card">
+      <img src="pororo.jpg" alt="Pororo">
+      <h3>Pororo</h3>
+      <p>Penguin kecil yang penuh rasa ingin tahu dan suka berpetualang.</p>
+    </div>
+
+    <div class="character-card">
+      <img src="crong.jpg" alt="Crong">
+      <h3>Crong</h3>
+      <p>Dinosaurus hijau kecil yang polos dan suka bermain.</p>
+    </div>
+
+    <div class="character-card">
+      <img src="loopy.jpg" alt="Loopy">
+      <h3>Loopy</h3>
+      <p>Berang-berang pemalu yang suka memasak dan berhati lembut.</p>
+    </div>
+
+    <div class="character-card">
+      <img src="poby.jpg" alt="Poby">
+      <h3>Poby</h3>
+      <p>Beruang kutub besar yang tenang, sabar, dan suka menolong.</p>
+    </div>
+
+    <div class="character-card">
+      <img src="eddy.jpg" alt="Eddy">
+      <h3>Eddy</h3>
+      <p>Rubah kecil cerdas yang suka membuat penemuan.</p>
+    </div>
+
+    <div class="character-card">
+      <img src="petty.jpg" alt="Petty">
+      <h3>Petty</h3>
+      <p>Penguin perempuan yang ceria, pintar, dan atletis.</p>
+    </div>
+
+    <div class="character-card">
+      <img src="harry.jpg" alt="Harry">
+      <h3>Harry</h3>
+      <p>Burung kolibri kecil yang suka bernyanyi tapi mudah kesal.</p>
+    </div>
+
+    <div class="character-card">
+      <img src="rody.jpg" alt="Rody">
+      <h3>Rody</h3>
+      <p>Robot kuning buatan Eddy yang kuat dan baik hati.</p>
+    </div>
+
+    <div class="character-card">
+      <img src="tongtong.jpg" alt="Tongtong">
+      <h3>Tongtong</h3>
+      <p>Naga oranye yang suka membantu meski sering salah mantra.</p>
+    </div>
+  </div>
+
+</body>
+</html>
